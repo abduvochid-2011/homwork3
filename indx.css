@@ -82,6 +82,14 @@
      border-radius: 10px;
      padding: 2px;
 }
+.box4{
+    padding: 4% 0%;
+    text-align: center;
+    background-color: #99B5EB;
+}
+.bx7 p{
+    padding: 3% 0%;
+}
 
 
 
@@ -119,5 +127,8 @@
     }
     .box3 h2{
         font-size: 20px;
+    }
+    .bx7{
+        padding: 5%;
     }
 }
