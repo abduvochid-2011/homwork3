@@ -90,6 +90,15 @@
 .bx7 p{
     padding: 3% 0%;
 }
+.box5{
+    padding: 4% 0%;
+    text-align: center;
+    background-color: #99C2A5;
+}
+.bx9 p{
+    padding: 3% 0%;
+}
+
 
 
 
@@ -130,5 +139,12 @@
     }
     .bx7{
         padding: 5%;
+    }
+    .bx9{
+        padding: 5%;
+    }
+    .bx10 img {
+        width: 328px;
+        height: 370px;
     }
 }
