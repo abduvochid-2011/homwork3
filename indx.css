@@ -98,6 +98,14 @@
 .bx9 p{
     padding: 3% 0%;
 }
+.box6{
+    padding: 4% 0%;
+    text-align: center;
+    background-color: #F9E78A;
+}
+.bx11 p{
+    padding: 3% 0%;
+}
 
 
 
@@ -144,6 +152,13 @@
         padding: 5%;
     }
     .bx10 img {
+        width: 328px;
+        height: 370px;
+    }
+    .bx11{
+        padding: 5%;
+    }
+    .bx12 img {
         width: 328px;
         height: 370px;
     }
