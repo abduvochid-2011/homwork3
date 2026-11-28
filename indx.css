@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+}
+.box1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 3%;
+    gap: 50px;
+}
+.bx2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+.bx2 span{
+    color: gray;
+}
+.bx3{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width:510px) {
+    
+    .bx2{
+        display: none;
+    }
+    .bx3{
+        display: flex;
+    }
+}
