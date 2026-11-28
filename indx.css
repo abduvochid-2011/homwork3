@@ -56,6 +56,33 @@
     color: white;
     border: none;
 }
+.box3{
+    background-color: #F5F7F8;
+    text-align: center;
+    padding: 5%;
+    margin-top: 5%;  
+    text-align: center; 
+}
+.box3 h2{
+    font-size: 30px;
+    padding: 5px 0px;
+}
+.a1{
+    background-color: #99B5EB;
+     border-radius: 10px;
+     padding: 2px;
+}
+.a2{
+    background-color: #99C2A5;
+     border-radius: 10px;
+     padding: 2px;
+}
+.a3{
+    background-color: #F9E78A;
+     border-radius: 10px;
+     padding: 2px;
+}
+
 
 
 
@@ -89,5 +116,8 @@
     }
     .bx4 h6{
         text-align: center;
+    }
+    .box3 h2{
+        font-size: 20px;
     }
 }
